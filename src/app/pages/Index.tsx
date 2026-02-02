@@ -11,7 +11,7 @@ import { FilterChip } from "@/app/components/FilterChip";
 import { projects } from "@/app/data/projects.tsx";
 import { aboutSections } from "@/app/data/about-sections";
 import svgPaths from "@/imports/svg-y56a1av4mu";
-import imgContainer from "figma:asset/684c91b5e593bccab89079b79d83bf9ea75098d0.png";
+import {imgContainer} from "@/assets/images/profile.png";
 import Container from "@/imports/Container";
 
 export default function IndexPage() {
