@@ -1,0 +1,8 @@
+export default {
+  p1ee47200: "M0 0H24V24H0z",
+  p25c8b1b0: "M0 0H24V24H0z",
+  p15166600: "M0 0H32V32H0z",
+  pd40e780: "M0 0H64V64H0z",
+  p2d25e300: "M0 0H64V64H0z",
+  p2a6e0600: "M0 0H24V24H0z",
+};
